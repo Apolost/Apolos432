@@ -1,0 +1,5 @@
+{
+  "name": "Zpracování Objednávek",
+  "description": "Aplikace pro automatický výpočet chybějícího množství z Excelu.",
+  "requestFramePermissions": []
+}
